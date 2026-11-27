@@ -1,0 +1,6 @@
+{"seq":10,"ref":"pay-1","action":"act-A","draft_rev":1,"state":"unknown","executed":null}
+{"seq":15,"ref":"pay-1","action":"act-A","draft_rev":1,"state":"received","executed":10}
+{"seq":20,"ref":"pay-1","action":"act-A","draft_rev":1,"state":"settled","executed":19}
+{"seq":21,"ref":"wd-1","action":"act-B","draft_rev":1,"state":"absent","executed":null}
+{"seq":22,"ref":"pay-2","action":"act-C","draft_rev":1,"state":"received","executed":22}
+{"seq":25,"ref":"pay-2","action":"act-C","draft_rev":1,"state":"settled","executed":25}

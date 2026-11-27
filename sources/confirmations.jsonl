@@ -1,0 +1,6 @@
+{"seq":7,"challenge":"challenge-a","resident":"r77","credential":"pc-old","action":"act-A","draft_rev":1,"result":"confirmed","confirmed_at":7,"expires":30}
+{"seq":9,"challenge":"challenge-b","resident":"r77","credential":"pc-old","action":"act-B","draft_rev":1,"result":"confirmed","confirmed_at":8,"expires":24}
+{"seq":13,"challenge":"challenge-a2","resident":"r77","credential":"pc-new","action":"act-A","draft_rev":1,"result":"confirmed","confirmed_at":13,"expires":28}
+{"seq":16,"challenge":"challenge-a3","resident":"r77","credential":"pc-new","action":"act-A","draft_rev":2,"result":"confirmed","confirmed_at":16,"expires":32}
+{"seq":18,"challenge":"challenge-b2","resident":"r77","credential":"pc-new","action":"act-B","draft_rev":1,"result":"refused","confirmed_at":18,"expires":25}
+{"seq":19,"challenge":"challenge-c","resident":"r81","credential":"pc-other","action":"act-C","draft_rev":1,"result":"confirmed","confirmed_at":18,"expires":28}

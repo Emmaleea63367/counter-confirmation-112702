@@ -1,0 +1,5 @@
+{"seq":1,"draft":"dr-1","rev":1,"resident":"r77","desk":"desk-n1","handover":"h1","intents":[{"id":"act-A","type":"refund","account":"ref-04","amount":3800}]}
+{"seq":2,"draft":"dr-2","rev":1,"resident":"r77","desk":"desk-n2","handover":"h2","intents":[{"id":"act-B","type":"withdraw","request":"svc-015"}]}
+{"seq":3,"draft":"dr-3","rev":1,"resident":"r81","desk":"desk-n1","handover":"h3","intents":[{"id":"act-C","type":"refund","account":"ref-81","amount":1240}]}
+{"seq":14,"draft":"dr-1","rev":2,"resident":"r77","desk":"desk-n3","handover":"h1","intents":[{"id":"act-A","type":"refund","account":"ref-52","amount":3800}]}
+{"seq":17,"draft":"dr-2","rev":1,"resident":"r77","desk":"desk-n3","handover":"h2","intents":[{"id":"act-B","type":"withdraw","request":"svc-015"}]}
